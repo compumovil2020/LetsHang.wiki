@@ -1,7 +1,7 @@
 # LetsHang
 
 ## ¿Qué es LetsHang?
-LetsHang es una aplicación móvil basada en Android....
+LetsHang es una aplicación móvil basada en Android...
 
 ## Funcionalidades principales
 * El usuario (Participante o host) tendrá un usuario con contraseña para el acceso a la plataforma.
