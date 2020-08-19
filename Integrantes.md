@@ -6,7 +6,7 @@
 
 ### Julio Mejía
 ***
-![](https://drive.google.com/file/d/1SjbeU0UteAv12fZYkSWX2Rov5z5ZeKkf/view?usp=sharing)
+![](https://www.facebook.com/photo/?fbid=10157619569034643&set=a.448333114642)
 ### Nicolas Lopez
 ***
 
