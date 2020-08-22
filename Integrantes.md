@@ -1,7 +1,7 @@
 ### Santiago Caro
 Estudiante de Noveno semestre de Ingeniería de Sistemas y apasionado de la tecnología. Actualmente hago énfasis en construcción de software y es en lo que me gustaría trabajar cuando me gradue. Asi mismo, tengo interés en la inteligencia artificial, desarrollo Web y desarrollo de aplicaciones.  Los lenguajes en los cuales me siento cómodo: C++, C, Java, Python, SQL, HTML5, CSS3, Javascript. Me gustaría aprender Kotlin, Dart
 <br>
-
+![Caro_Santiago](https://user-images.githubusercontent.com/23182382/90958743-ef874d00-e45b-11ea-8436-850f61f6ca2f.jpg)
 ***
 
 ### Juan Camilo Chafloque
