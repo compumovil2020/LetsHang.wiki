@@ -6,6 +6,9 @@ Estudiante de Noveno semestre de Ingeniería de Sistemas y apasionado de la tecn
 
 ### Juan Camilo Chafloque
 ***
+Estudiante de Ingeniería de Sistemas e Ingeniería Industrial. Voy en onceavo semestre y hagó énfasis de logística (Industrial) y construcción de software (Sistemas). Mis intereses académicos son la investigación de operaciones, temas de logística y producción por parte de la ingeniería industrial y desarrollo de aplicaciones y análitica de datos por parte de la ingeniería de sistemas. Los lenguajes en los cuales me siento cómodo son: C++, C, Java, Python, SQL, VBA, Gusek, HTML, CSS, Typescript, Javascript.
+
+https://avatars1.githubusercontent.com/u/53006057?s=400&u=14649714c616f9457b99b360491fbb09005dcd1e&v=4
 
 ### Julio Mejía
 ***
