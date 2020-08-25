@@ -10,8 +10,7 @@ Estudiante de Noveno semestre de Ingeniería de Sistemas y apasionado de la tecn
 ### Julio Mejía
 ***
 Soy Julio Andrés Mejía, nací en Bogotá y estudio Ingeniería de Sistemas e Ingeniería Industrial, voy en Onceavo semestre y ya estoy por acabar Ingeniería Industrial. Hago énfasis de métodos cuántitativos (Industrial) y comunicaciones y redes (Sistemas), me gusta mucho lo que es investigación de operaciones y la analítica de datos para la toma de decisiones. Así mismo tengo interés en la inteligencia artificial, desarrollo móvil. Los lenguajes/programas con los cuales me siento cómodo son: C++, Java, SQL, VBA, Gusek, FlexSim, Python. Me gustaría aprender Javascript, HTML, CSS y Kotlin. 
-<br>
-<p align="center"> <img src="https://avatars3.githubusercontent.com/u/19478156?s=400&u=e212072db4d970e090f0fb60dc0441b7c9689415&v=4"> </p>
+
 ### Nicolas Lopez
 ***
 Nací en Cali pero vivo en Bogotá desde hace 12 años. Actualmente soy estudiante de noveno semestre de ingeniería de sistemas donde hago énfasis en construcción de software y computación gráfica pero tambien tengo interés en la programación web y el desarrollo móvil. Participé en 2 campamentos de liderazo de la facultad de economía (ECO1 y ECO2). En cuanto a lenguajes que manejo: C++ Java OpenGL OpenCV Pyhton HTML5 CSS3 Javascript MySQL
