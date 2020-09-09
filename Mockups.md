@@ -1,0 +1,1 @@
+A continuación se muestran los mockups creados para la aplicación de LetsHang
