@@ -12,6 +12,7 @@ LetsHang es una aplicación móvil basada en Android. Tiene como objetivo princi
 * El usuario podrá realizar busquedas personalizadas con el fin de ver posibles eventos que le puedan interesar y tambien ver el perfil del host.
 * Los hosts podrán crear eventos o actividades de diferentes tipos (Cultural, deportivo, tecnologico, etc.) y definir las características que tendrá dicho evento (Capacidad, ubicación, precios, código de vestimenta, requerimientos mínimos, etc.).
 * Los participantes podrán asistir y participar en eventos de diferentes tipos (Cultural, deportivo, tecnologico, etc.) y visualizar información sobre los eventos inscritos.
+* Los participantes podrán realizar sugerencias en la aplicación, sobre eventos proximos que quisieran ver o asistir. El sistema, mostrará dicha información a los hosts pertinentes.
 * Los usuarios recibirán notificaciones a eventos próximos basados en localización (Cercanía) o gustos/preferencias.
 * Los hosts y participantes podrán intercambiar mensajes en un chat para obtener información.
 * Los hosts y sus eventos podrán ser calificados por los participantes del evento.
