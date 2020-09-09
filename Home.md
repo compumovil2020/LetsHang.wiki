@@ -1,5 +1,7 @@
 # LetsHang
 
+![Logo](https://i.imgur.com/0lIcU9p.png)
+
 ## ¿Qué es LetsHang?
 LetsHang es una aplicación móvil basada en Android. Tiene como objetivo principal permitir a los usuarios de la aplicación, la creación y asistencia de diferentes tipos de eventos y actividades que les puedan interesar, así como dar recomendaciones y notificaciones de eventos próximos que puedan interesarle al usuario. De esta manera, LetsHang permite a las personas conectarse e interrelacionarse con diferentes grupos de personas y así poder conocer más acerca de las diferentes actividades que se pueden hacer en la ciudad que se encuentre.
 
