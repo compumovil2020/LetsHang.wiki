@@ -2,4 +2,4 @@
 En esta sección podrá encontrar el diagrama de clases de _LetsHang_
 
 
-![Diagrama de Clases](https://i.imgur.com/llcA5ig.png)
+![Diagrama de Clases](https://i.imgur.com/bb0vFVv.png)
